@@ -1,0 +1,8 @@
+bin/
+data/
+.env
+.git/
+web/
+docs/
+scripts/
+.trae/

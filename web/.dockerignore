@@ -1,0 +1,8 @@
+node_modules
+.next
+cache
+next-env.d.ts
+npm-debug.log
+.DS_Store
+Dockerfile
+.dockerignore
